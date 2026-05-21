@@ -87,4 +87,4 @@ This ensures the progress never exceeds 100%.
 
 ## Author
 
-Rashidur Rahman Shawon(Zig Shaw)
+Build with love by Rashidur Rahman Shawon(Zig Shaw)
